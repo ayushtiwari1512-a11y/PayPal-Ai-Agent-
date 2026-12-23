@@ -4,3 +4,16 @@ node_modules/
 !.env.example
 *.log
 client/dist/
+
+# Local backups and temporary files
+*.bak
+*.backup*
+*.before-*
+*.pre-*
+recovery-check/
+patch-*.ps1
+add-payment-handler.ps1
+MerchantRelay-Files.zip
+OneNote Notebooks/
+
+*.damaged-backup
