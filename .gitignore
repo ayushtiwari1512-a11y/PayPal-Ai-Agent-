@@ -17,3 +17,4 @@ MerchantRelay-Files.zip
 OneNote Notebooks/
 
 *.damaged-backup
+/public/

@@ -1442,7 +1442,7 @@ app.post("/api/merchant/copilot", async (req, res) => {
 // FRONTEND STATIC FILES
 // --------------------------------------------------
 
-const clientDistPath = path.join(__dirname, "..", "client", "dist");
+const clientDistPath = path.join(__dirname, "..", "public");
 
 if (fs.existsSync(clientDistPath)) {
   app.use(express.static(clientDistPath));
